@@ -17,7 +17,7 @@ Werkzeug==3.0.1
 opencv-python==4.8.1.78
 
 # Numerical computing
-numpy==1.24.3
+numpy==2.5.5
 
 # Database (SQLite is built-in to Python)
 # For production, consider:
