@@ -5,19 +5,19 @@
 # Date: September 2025
 
 # Core web framework
-Flask==3.0.0
-Flask-CORS==4.0.0
+Flask==3.1.3
+Flask-CORS==6.0.5
 
 # Authentication and user management
 Flask-Login==0.6.3
-bcrypt==4.1.2
-Werkzeug==3.0.1
+bcrypt==5.1.0
+Werkzeug==3.1.9
 
 # Computer vision and image processing
-opencv-python==4.8.1.78
+opencv-python==5.1.0.95
 
 # Numerical computing
-numpy==1.24.3
+numpy==2.5.5
 
 # Database (SQLite is built-in to Python)
 # For production, consider:
@@ -25,18 +25,18 @@ numpy==1.24.3
 # PyMySQL==1.1.0          # MySQL
 
 # Security and encryption
-cryptography==41.0.7
-PyJWT==2.8.0
+cryptography==51.0.1
+PyJWT==2.15.1
 
 # Data handling and validation
-marshmallow==3.20.1
-email-validator==2.1.0.post1
+marshmallow==4.4.0
+email-validator==2.4.0
 
 # Environment and configuration
-python-dotenv==1.0.0
+python-dotenv==1.2.5
 
 # Production server (optional)
-gunicorn==21.2.0
+gunicorn==27.0.1
 
 # Development and testing (optional)
 # pytest==7.4.3
