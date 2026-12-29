@@ -33,7 +33,7 @@ marshmallow==3.20.1
 email-validator==2.1.0.post1
 
 # Environment and configuration
-python-dotenv==1.0.0
+python-dotenv==1.2.4
 
 # Production server (optional)
 gunicorn==21.2.0
