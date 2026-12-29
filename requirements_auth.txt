@@ -25,7 +25,7 @@ numpy==1.24.3
 # PyMySQL==1.1.0          # MySQL
 
 # Security and encryption
-cryptography==41.0.7
+cryptography==51.0.1
 PyJWT==2.8.0
 
 # Data handling and validation
